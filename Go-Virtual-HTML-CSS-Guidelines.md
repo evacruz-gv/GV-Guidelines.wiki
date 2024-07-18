@@ -1,6 +1,6 @@
 Bienvenido, conoce las guidelines que usamos en Go Virtual para generar páginas web de fácil lectura y mantenimiento. Por favor respeta los siguientes puntos al hacer desarrollo de páginas web. 
 
-## Bootstrap 3.4.1
+## Grid System Bootstrap 3.4.1
 
 DealerOn utiliza Bootstrap 3.4.1 como framework con el que se construyen sus sitios web. 
 
