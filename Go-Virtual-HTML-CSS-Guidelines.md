@@ -24,13 +24,6 @@ Si bien podrían usarse otros metodos como:
 
 Se prioriza el uso de las [clases del Bootstrap grid system](https://getbootstrap.com/docs/3.4/css/#grid-options) para facilitar la creación y mantenimiento colaborativo de las páginas.
 
-## Nomenclatura
-
-Para nombrar clases, ID's y funciones:
-
-Para facilitar lectura en DealerOn y los sitios Go Virtual se usan [convenciones de nomenclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) comunmente encontraras camelCase y Kebab case, por lo que se les da prioridad al uso de estas dos convenciones.
-
-Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
 
 ## Media queries
 
@@ -40,8 +33,7 @@ Para casos especificos que lo requieran pueden usarse breakpoints adicionales pa
 
 No repetir las media queries, integrar dentro de ellas todas las clases necesarias. 
 
-## Comentarios
-Por favor deja comentarios en el HTML y CSS que ayuden a identificar secciones, actualizaciones y demás información importante. 
+
 
 # Buenas prácticas
 ## Estructura y semántica
@@ -57,7 +49,7 @@ El atributo ```alt``` y title ```title``` en imágenes debe tener texto descript
 
 ## Código limpio y legible
 
-Usa indentación consistente, por ejemplo: 
+### Indentación consistente
 ```
     <div class="desktop container pad-x hidden-xxs hidden-xs hidden-sm">
         <div id="leftBlockInfo" class="pull-left" data-dotagging-product-name="Website|Header" data-dotagging-element-type="header">
@@ -78,7 +70,16 @@ Usa indentación consistente, por ejemplo:
             </ul>
         </div>
 ```
+### Nomenclatura
 
+Para nombrar clases, ID's y funciones:
+
+Para facilitar lectura en DealerOn y los sitios Go Virtual se usan [convenciones de nomenclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) comunmente encontraras camelCase y Kebab case, por lo que se les da prioridad al uso de estas dos convenciones.
+
+Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
+
+### Comentarios
+Por favor deja comentarios en el HTML y CSS que ayuden a identificar secciones, actualizaciones y demás información importante. 
 
 
 
