@@ -81,5 +81,22 @@ Usar nombres descriptivos que esten relacionados con el elemento y su función, 
 ### Comentarios
 Deja comentarios en el HTML y CSS que ayuden a identificar secciones, para explicar partes del código que no son obvias, para escribir fechas de actualización u otra información importante.
 
+### Evita uso de JS y CSS in-line
+Para mejorar la velocidad de carga y mantener el código limpio.
 
+No usar:
+```
+<div class="background-color: #ccc; color: #000;">
+```
+Usar:
+
+```
+<style>
+ .gris {
+  background-color: #ccc; 
+  color: #000;
+ }
+</style>
+<div class="gris">
+```
 
