@@ -37,7 +37,7 @@ No repetir las media queries, integrar dentro de ellas todas las clases necesari
 
 Ya que Boostrap 3 se lanzó en el 2013, hace más de 10 años, hay actualizaciones de HTML5 que no existen en las clases de Boostrap 3. Las más importantes son [Flexbox](https://developer.mozilla.org/es/docs/Web/CSS/CSS_flexible_box_layout/Basic_concepts_of_flexbox) y [CSS grid](https://developer.mozilla.org/es/docs/Web/CSS/CSS_grid_layout), usando estos metodos se pueden crear diseños más dinámicos y visualmente complejos.
 
-Para usar este metodo debe crearse un contenedor padre con la clase ```container-fluid``` que otorga un ancho de 100% en todo tamaño de pantallas, dentro de este debe colocarse el codigo que use Flexbox o CSS grid. 
+Para usar este metodo debe crearse un contenedor padre con la clase ```container``` que otorga un ancho fijo o bien ```container-fluid``` que otorga un ancho de 100vw, dentro de este debe colocarse el codigo que use Flexbox o CSS grid. 
 
 ```
 <style>
