@@ -2,7 +2,7 @@ Bienvenido, conoce las guidelines que usamos en Go Virtual para generar páginas
 
 DealerOn utiliza Bootstrap 3.4.1 como framework con el que se construyen sus sitios web. 
 
-Por favor consulta la documentación de Bootstrap 3.4.1 para conocer a fondo el [grid system](https://getbootstrap.com/docs/3.4/css/#grid) y los componentes que tiene disponibles. Puedes ver ejemplos de su uso en la sección de [ejemplos](https://getbootstrap.com/docs/3.4/getting-started/#examples). 
+Por favor consulta la documentación de [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/) para conocer a fondo el [grid system](https://getbootstrap.com/docs/3.4/css/#grid) y los componentes que tiene disponibles. Puedes ver ejemplos de su uso en la sección de [ejemplos](https://getbootstrap.com/docs/3.4/getting-started/#examples). 
 
 Para usar media queries en el CSS deben considerar las cuatro media queries que define [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/#grid-media-queries) Extra small devices Phones (<768px), Small devices Tablets (≥768px), Medium devices Desktops (≥992px), Large devices Desktops (≥1200px). 
 
