@@ -79,7 +79,7 @@ Para facilitar lectura en DealerOn y los sitios Go Virtual se usan [convenciones
 Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
 
 ### Comentarios
-Por favor deja comentarios en el HTML y CSS que ayuden a identificar secciones, actualizaciones y demás información importante. 
+Deja comentarios en el HTML y CSS que ayuden a identificar secciones, para explicar partes del código que no son obvias, para escribir fechas de actualización u otra información importante.
 
 
 
