@@ -55,6 +55,30 @@ El atributo ```alt``` y title ```title``` en imágenes debe tener texto descript
 
 ```<img src="/static/dealer-21723/GWM-PORTADA-POER-PAGINA-WEB-AUTOCAPITAL.png" alt="GWM POER" title="GWM POER">```
 
+Código limpio y legible
+Indentación 
+Usa una indentación consistente, por ejemplo: 
+```
+    <div class="desktop container pad-x hidden-xxs hidden-xs hidden-sm">
+        <div id="leftBlockInfo" class="pull-left" data-dotagging-product-name="Website|Header" data-dotagging-element-type="header">
+            <ul class="list-inline vert-middle margin-x">
+                <li class="manuLogo margin-right_5x">
+                    <a href="/" data-dotagging-element-color="#00" data-dotagging-link-url="/" data-dotagging-event="cta_interaction" data-dotagging-event-action-result="open" data-dotagging-element-text="#DEALERMAKE#" data-dotagging-element-order="0" data-dotagging-element-subtype="image">
+                        <img class="img-responsive" src="#LOGOPATH#transparent/chevrolet.png" title="#DEALERMAKE#" alt="#DEALERMAKE#">
+                    </a>
+                </li>
+                <li class="dealerLogo">
+                    <a href="/" data-dotagging-element-color="#00" data-dotagging-link-url="/" data-dotagging-event="cta_interaction" data-dotagging-event-action-result="open" data-dotagging-element-text="#NAME#" data-dotagging-element-order="1" data-dotagging-element-subtype="image">
+                        <img class="img-responsive" src="#MISCPATH#logo.png" title="#NAME#" alt="#NAME# #CITY#, #STATE#">
+                    </a>
+                </li>
+                <li class="dealerName">
+                    <h3 class="h2 margin-x">#NAME#</h3>
+                </li>
+            </ul>
+        </div>
+```
+
 
 
 
