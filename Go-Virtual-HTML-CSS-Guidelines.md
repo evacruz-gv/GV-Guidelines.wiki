@@ -8,13 +8,18 @@ Por favor consulta la documentación de [Bootstrap 3.4.1](https://getbootstrap.c
 
 Se le da prioridad al uso del grid system de Bootstrap 3.4.1 para crear contenedores responsivos. 
 
-Por ejemplo, es preferible usar ´<div class="col-sm-6 col-md-12" id="col-ex">´ para crear un contenedor que tenga un ancho de 50% en pantalla igual o menor que 768px y un ancho del 100% en pantalla igual o mayor que 992px. 
+Por ejemplo, para crear un contenedor que tenga un ancho de 50% en pantalla igual o menor que 768px y un ancho del 100% en pantalla igual o mayor que 992px.  
 
-Podrian usarse otros metodos para lograr el mismo resultado como:
+Es preferible usar ```<div class="col-sm-6 col-md-12" id="col-ex">```
+
+Si bien podrían usarse otros metodos como:
+
+```
 @media (min-width: 769px) { #col-ex: width: 100%; }
 @media (max-width: 768px) { #col-ex: width: 50%; }
+```
 
-Sin embargo se le da preferencia al uso de las clases del Bootstrap Grid System para un mejor uso colaborativo de los contenedores responsivos. 
+Se le da preferencia al uso de las clases del Bootstrap Grid System para facilitar la creación y mantenimiento colaborativo de las páginas.
 
 ## Nomenclatura
 
