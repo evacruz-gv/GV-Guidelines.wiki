@@ -15,7 +15,7 @@ Es preferible usar ```<div class="col-sm-6 col-md-12" id="col-ex">```
 Si bien podrían usarse otros metodos como:
 
 ```
-@media (min-width: 769px) { #col-ex: width: 100%; }
+@media (min-width: 992px) { #col-ex: width: 100%; }
 @media (max-width: 768px) { #col-ex: width: 50%; }
 ```
 
