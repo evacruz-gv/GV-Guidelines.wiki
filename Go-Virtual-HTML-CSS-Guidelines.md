@@ -43,6 +43,13 @@ No repetir las media queries, integrar dentro de ellas todas las clases necesari
 ## Comentarios
 Por favor deja comentarios en el HTML y CSS que ayuden a identificar secciones, actualizaciones y demás información importante. 
 
+# Buenas prácticas
+## Estructura y semántica
+Utiliza la etiqueta ```<section>``` para separar las secciones principales de tu código.
+Otras etiquetas como ```<header>, <nav>, <main>, <footer>``` las usan elementos que no podemos editar dentro del CMS. 
+Las etiquetas deben estar correctamente anidadas y cerradas.
+El atributo ```alt``` en imágenes debe tener texto descriptivo de la página que se esta trabajando, ya que mejora el SEO de la página. 
+
 
 
 
