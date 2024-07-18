@@ -6,11 +6,19 @@ DealerOn utiliza Bootstrap 3.4.1 como framework con el que se construyen sus sit
 
 Por favor consulta la documentación de [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/) para conocer a fondo el [grid system](https://getbootstrap.com/docs/3.4/css/#grid) y los componentes que tiene disponibles. Puedes ver ejemplos de su uso en la sección de [ejemplos](https://getbootstrap.com/docs/3.4/getting-started/#examples). 
 
+Se le da prioridad al uso del grid system de Bootstrap 3.4.1 para crear contenedores responsivos. Por ejemplo, es preferible usar <div class="col-sm-6 col-md-12" id="col-ex"> para crear un contenedor que tenga un ancho de 50% en pantalla igual o menor que 768px y un ancho del 100% en pantalla igual o mayor que 992px. 
+
+Podrian usarse otros metodos para lograr el mismo resultado como:
+@media (min-width: 769px) { #col-ex: width: 100%; }
+@media (max-width: 768px) { #col-ex: width: 50%; }
+
+Sin embargo se le da preferencia al uso de las clases del Bootstrap Grid System para un mejor uso colaborativo de los contenedores responsivos. 
+
 ## Nomenclatura
 
 Para nombrar clases, ID's y funciones:
 
-Usar una [convención de nomeclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) para nombrar clases, funciones, id, etc. En DealerOn y los sitios GV comunmente encontraras camelCase y Kebab case.
+Usar una [convención de nomeclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case). En DealerOn y los sitios GV comunmente encontraras camelCase y Kebab case, por lo que se les da prioridad a estas dos convenciones.
 
 Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
 
@@ -21,6 +29,10 @@ Al usar media queries da prioridad a las cuatro media queries que define [Bootst
 Para casos especificos que lo requieran pueden usarse breakpoints adicionales para pantallas extra extra chicas 567px y extra grandes 1800px, esto basado en breakpoints que se han observado en código de DealerOn. 
 
 No repetir las media queries, integrar dentro de ellas todas las clases necesarias. 
+
+## Comentarios
+Por favor deja comentarios en el HTML y CSS que ayuden a identificar secciones, actualizaciones y demás información importante. 
+
 
 
 
