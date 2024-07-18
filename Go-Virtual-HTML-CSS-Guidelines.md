@@ -39,6 +39,38 @@ Ya que Boostrap 3 se lanzó en el 2013, hace más de 10 años, hay actualizacion
 
 Para usar este metodo debe crearse un contenedor padre con la clase ```container-fluid``` que otorga un ancho de 100% en todo tamaño de pantallas, dentro de este debe colocarse el codigo que use Flexbox o CSS grid. 
 
+```
+<style>
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-gap: 10px; 
+      background-color: #f0f0f0;
+      padding: 20px;
+    }
+  
+    .grid-item {
+      background-color: #ccc; 
+      padding: 20px; 
+      text-align: center; 
+    }
+  </style>
+
+<!--Quick Links-->
+<section>
+    <div class="container-fluid">
+        <div class="grid-container">
+            <div class="grid-item">1</div>
+            <div class="grid-item">2</div>
+            <div class="grid-item">3</div>
+            <div class="grid-item">4</div>
+            <div class="grid-item">5</div>
+            <div class="grid-item">6</div>
+        </div>
+    </div>
+</section>
+```
+
 # Buenas prácticas
 ## Estructura y semántica
 Utiliza la etiqueta ```<section>``` para separar las secciones principales de tu código.
