@@ -25,7 +25,7 @@ Se le da preferencia al uso de las clases del Bootstrap Grid System para facilit
 
 Para nombrar clases, ID's y funciones:
 
-Usar una [convención de nomeclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case). En DealerOn y los sitios GV comunmente encontraras camelCase y Kebab case, por lo que se les da prioridad a estas dos convenciones.
+Para facilitar lectura en DealerOn y los sitios Go Virtual se usan [convenciones de nomenclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) comunmente encontraras camelCase y Kebab case, por lo que se les da prioridad al uso de estas dos convenciones.
 
 Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
 
