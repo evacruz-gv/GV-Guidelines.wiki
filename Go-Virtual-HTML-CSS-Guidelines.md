@@ -55,9 +55,9 @@ El atributo ```alt``` y title ```title``` en imágenes debe tener texto descript
 
 ```<img src="/static/dealer-21723/GWM-PORTADA-POER-PAGINA-WEB-AUTOCAPITAL.png" alt="GWM POER" title="GWM POER">```
 
-Código limpio y legible
-Indentación 
-Usa una indentación consistente, por ejemplo: 
+## Código limpio y legible
+
+Usa indentación consistente, por ejemplo: 
 ```
     <div class="desktop container pad-x hidden-xxs hidden-xs hidden-sm">
         <div id="leftBlockInfo" class="pull-left" data-dotagging-product-name="Website|Header" data-dotagging-element-type="header">
