@@ -8,9 +8,11 @@ Por favor consulta la documentación de [Bootstrap 3.4.1](https://getbootstrap.c
 
 ## Nomenclatura
 
+Para nombrar clases, ID's y funciones:
+
 Usar una [convención de nomeclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) para nombrar clases, funciones, id, etc. En DealerOn y los sitios GV comunmente encontraras camelCase y Kebab case.
 
-Usar nombres que esten relacionados con el elemento o su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
+Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
 
 ## Media queries
 
