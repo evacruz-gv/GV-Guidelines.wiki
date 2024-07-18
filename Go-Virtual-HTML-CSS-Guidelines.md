@@ -1,11 +1,13 @@
 Bienvenido, conoce las guidelines que usamos en Go Virtual para generar páginas web de fácil lectura y mantenimiento. Por favor respeta los siguientes puntos al hacer desarrollo de páginas web. 
 
-## Grid System Bootstrap 3.4.1
+## Bootstrap 3.4.1
 
 DealerOn utiliza [Boostrap 3.4.1](https://getbootstrap.com/docs/3.4/) como framework con el que se construyen sus sitios web. 
 Bootstrap es un framework HTML, CSS y JS para desarrollar proyectos responsivos mobile-first. Ayuda en el proceso de desarrollo front-end ya que esta hecho para que lo usen usuarios de diferentes niveles de habilidades así como dispositivos de diferentes tamaños.
 
 Por favor consulta la documentación de [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/) para conocer a fondo el [grid system](https://getbootstrap.com/docs/3.4/css/#grid) y los componentes que tiene disponibles. Puedes ver ejemplos de su uso en la sección de [ejemplos](https://getbootstrap.com/docs/3.4/getting-started/#examples). 
+
+## Grid System Bootstrap 3.4.1
 
 Se le da prioridad al uso del grid system de Bootstrap 3.4.1 para crear contenedores responsivos. 
 
