@@ -19,7 +19,7 @@ Si bien podrían usarse otros metodos como:
 @media (max-width: 768px) { #col-ex: width: 50%; }
 ```
 
-Se le da preferencia al uso de las clases del Bootstrap Grid System para facilitar la creación y mantenimiento colaborativo de las páginas.
+Se prioriza el uso de las [clases del Bootstrap grid system](https://getbootstrap.com/docs/3.4/css/#grid-options) para facilitar la creación y mantenimiento colaborativo de las páginas.
 
 ## Nomenclatura
 
