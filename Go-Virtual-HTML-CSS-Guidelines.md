@@ -51,7 +51,7 @@ Otras etiquetas como ```<header>, <nav>, <main>, <footer>``` las usan elementos 
 
 Las etiquetas deben estar correctamente anidadas y cerradas.
 
-El atributo ```alt``` y title ```alt``` en imágenes debe tener texto descriptivo de la página que se esta trabajando, ya que mejora el SEO de la página. 
+El atributo ```alt``` y title ```title``` en imágenes debe tener texto descriptivo de la página que se esta trabajando, ya que mejora el SEO de la página. 
 
 ```<img src="/static/dealer-21723/GWM-PORTADA-POER-PAGINA-WEB-AUTOCAPITAL.png" alt="GWM POER" title="GWM POER">```
 
