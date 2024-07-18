@@ -9,7 +9,7 @@ Para nombrar clases y id usar camelCase para
 
 Para usar media queries en el CSS deben considerar las cuatro media queries que define [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/#grid-media-queries) Extra small devices Phones (<768px), Small devices Tablets (≥768px), Medium devices Desktops (≥992px), Large devices Desktops (≥1200px). 
 
-Usar una [convención de nomeclatura](Convenciones de nomenclatura: Camel, Pascal, Kebab y Snake case) para nombrar clases, funciones, id, etc. En DealerOn y los sitios GV comunmente encontraras camelCase y Kebab case.
+Usar una [convención de nomeclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) para nombrar clases, funciones, id, etc. En DealerOn y los sitios GV comunmente encontraras camelCase y Kebab case.
 
 Para casos especificos que lo requieran pueden usarse breakpoints adicionales para pantallas extra extra chicas 567px y extra grandes 1800px, esto basado en breakpoints que se han observado en código de DealerOn. 
 
