@@ -27,7 +27,7 @@ Se prioriza el uso de las [clases del Bootstrap grid system](https://getbootstra
 
 ## Media queries
 
-Al usar media queries da prioridad a las cuatro media queries que define [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/#grid-media-queries) Extra small devices Phones (<768px), Small devices Tablets (≥768px), Medium devices Desktops (≥992px), Large devices Desktops (≥1200px). Usa solo las que necesites, no es necesario que uses las cuatro si no las necesitas. 
+Al usar media queries en el proceso de crear tus propios estilos CSS da prioridad a las cuatro media queries que define [Bootstrap 3.4.1](https://getbootstrap.com/docs/3.4/css/#grid-media-queries) Extra small devices Phones (<768px), Small devices Tablets (≥768px), Medium devices Desktops (≥992px), Large devices Desktops (≥1200px). Usa solo las que necesites, no es necesario que uses las cuatro si no las necesitas. 
 
 Para casos especificos que lo requieran pueden usarse breakpoints adicionales para pantallas extra extra chicas 567px y extra grandes 1800px, esto basado en breakpoints que se han observado en código de DealerOn. 
 
