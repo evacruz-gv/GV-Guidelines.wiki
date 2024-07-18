@@ -41,6 +41,8 @@ Utiliza la etiqueta ```<section>``` para separar las secciones principales de tu
 
 Otras etiquetas como ```<header>, <nav>, <main>, <footer>``` las usan elementos que no podemos editar dentro del CMS. 
 
+Dato: Todo el código que se escribe en Custom HTML Code en el CMS de DealerOn, está dentro de la etiqueta ```<body>```
+
 Las etiquetas deben estar correctamente anidadas y cerradas.
 
 El atributo ```alt``` y title ```title``` en imágenes debe tener texto descriptivo de la página que se esta trabajando, ya que mejora el SEO de la página. 
