@@ -79,7 +79,7 @@ Es imperativo probar el código generado directamente en el CMS ya que por el mo
 
 ## Botones
 
-En DealerOn la creación de botones se hace mediante un anchor al que se le agregan las clases de [botón de Bootstrap](https://getbootstrap.com/docs/3.4/css/#buttons) ademas de esas clases la clase principal para botones call to action usados en DO, se llama btn-cta.
+En DealerOn la creación de botones se hace mediante un anchor al que se le agregan las clases de [botón de Bootstrap](https://getbootstrap.com/docs/3.4/css/#buttons) ademas de esas clases la clase principal para botones call to action usados en DO se llama btn-cta.
 
 ```
 <a class="btn btn-cta" href="#" role="button">Boton</a>
@@ -98,7 +98,7 @@ En todas las imágenes que se desean usar de manera resposiva es necesario añad
 
 Se prefiere el uso de ```font-size: small;``` font-size: medium;``` ```font-size: large;``` para crear diferentes tamaños de texto o bien px en lugar de otras unidades de medidas.
 
-##Especificidad
+## Especificidad en el uso de selectores CSS
 
 Al crear una página Custom HTML, el código que se está creando se encuentra dentro de la etiqueta ```<body>```. 
 Las clases y funciones generadas afectan también al nav, al footer y otros elementos siempre visibles en el sitio como los floating links. 
