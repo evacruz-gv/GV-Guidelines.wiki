@@ -85,9 +85,9 @@ En DealerOn la creación de botones se hace mediante un anchor al que se le agre
 <a class="btn btn-cta" href="#" role="button">Boton</a>
 ```
 
-##Imágenes responsivas
+## Imágenes responsivas
 
-En todas las imágenes que se desean usar de manera resposiva es necesario añadir la clase ```img-responsive``` como se menciona en la documentación de Boostrap, ya que de lo contrario las imágenes no se adaptaran al ancho de pantalla en el que se están visualizando. 
+En todas las imágenes que se desean usar de manera resposiva es necesario añadir la clase ```img-responsive``` como se menciona en la [documentación de Bootsrap](https://getbootstrap.com/docs/3.4/css/#images-responsive), ya que de lo contrario las imágenes no se adaptaran al ancho de pantalla en el que se están visualizando. 
 
 ```
 <img src="..." class="img-responsive" alt="Nissan March">
