@@ -109,7 +109,7 @@ Las clases y funciones generadas afectan también al nav, al footer y otros elem
 
 Es por eso que se tiene que ser muy especifico con los selectores que se usan al crear estilos CSS, ya que unicamente deben aplicarse a los elementos deseados y no al resto del sitio. 
 
-Por ejemplo, si se quiere dar estilo a una lista debería hacerse así:
+A continuación se muestra la forma adecuada de usar selectores css. En este ejemplo se aplica el estilo creado unicamente a la lista desordenada con la clase  ```nissan-modelos```.
 
 ```
 <style>
@@ -129,9 +129,8 @@ ul.nissan-modelos li {
   <li>Kicks</li>
 </ul>
 ```
-En este ejemplo se aplica el estilo creado unicamente a la lista desorddenada con la clase  ```nissan-modelos```.
 
-Si al contrario se hiciera lo siguiente:
+Por otro lado, si se hiciera de la siguiente manera todas las etiquetas ```<ul>``` serian afectadas por el estilo creado, incluyendo el nav, footer y floating links, ya que estos elementos utilizan la etiqueta ```<ul>```. 
 
 ```
 <style>
@@ -151,7 +150,7 @@ ul li {
   <li>Kicks</li>
 </ul>
 ```
-Todas las etiquetas <ul> serian afectadas por el estilo creado, incluyendo el nav, footer y floating links, ya que estos elementos utilizan la etiqueta <ul>. 
+
 
 # Buenas prácticas HTML en general
 ## Estructura y semántica
