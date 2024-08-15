@@ -31,7 +31,8 @@ Al usar media queries en el proceso de crear tus propios estilos CSS da priorida
 
 Para casos especificos que lo requieran pueden usarse breakpoints adicionales para pantallas extra extra chicas 567px y extra grandes 1800px, esto basado en breakpoints que se han observado en código de DealerOn. 
 
-No repetir las media queries, integrar dentro de ellas todas las clases necesarias. 
+Favor de mantener ordenadas las media queries, es decir no repetir innecesariamente varias veces una misma media querie, que sean legibles y diferenciables.
+
 
 ## Flexbox y CSS Grid
 
@@ -70,10 +71,87 @@ Para usar este metodo debe crearse un contenedor padre con la clase ```container
     </div>
 </section>
 ```
+# Buenas prácticas en DealerOn
 
-# Buenas prácticas
+## Probar código directamente en el CMS
+
+Es imperativo probar el código generado directamente en el CMS ya que por el momento no contamos con ninguna manera de replicar exactamente la manera en que DealerOn compila el código de manera local. Al crear una página, utiliza el link generado en el CMS para ver tu trabajo y verificar que está funcionando y visualizandose de manera correcta. 
+
+## Botones
+
+En DealerOn la creación de botones se hace mediante un anchor al que se le agregan las clases de [botón de Bootstrap](https://getbootstrap.com/docs/3.4/css/#buttons) ademas de esas clases la clase principal para botones call to action usados en DO, se llama btn-cta.
+
+```
+<a class="btn btn-cta" href="#" role="button">Boton</a>
+```
+
+##Imágenes responsivas
+
+En todas las imágenes que se desean usar de manera resposiva es necesario añadir la clase ```img-responsive``` como se menciona en la documentación de Boostrap, ya que de lo contrario las imágenes no se adaptaran al ancho de pantalla en el que se están visualizando. 
+
+```
+<img src="..." class="img-responsive" alt="Nissan March">
+
+```
+
+## Diferentes tamaños de texto
+
+Se prefiere el uso de ```font-size: small;``` font-size: medium;``` ```font-size: large;``` para crear diferentes tamaños de texto o bien px en lugar de otras unidades de medidas.
+
+##Especificidad
+
+Al crear una página Custom HTML, el código que se está creando se encuentra dentro de la etiqueta ```<body>```. 
+Las clases y funciones generadas afectan también al nav, al footer y otros elementos siempre visibles en el sitio como los floating links. 
+
+Es por eso que se tiene que ser muy especifico al definir estilos CSS, en los que debe especificarse el elemento al que se va a aplicar el estilo. 
+
+Por ejemplo, si se quiere dar estilo a una lista debería hacerse así:
+
+```
+<style>
+ul.nissan-modelos {
+  background: #3399ff;
+  padding: 20px;
+}
+ul.nissan-modelos li {
+  background: #cce5ff;
+  color: darkblue;
+  margin: 5px;
+}
+</style>
+<ul class="nissan-modelos">
+  <li>Versa</li>
+  <li>March</li>
+  <li>Kicks</li>
+</ul>
+```
+En donde al asignar la clase nissan-modelos a la etiqueta ```<ul>``` se puede llamar especificamente esa clase en los estilos CSS.
+
+Si al contrario unicamente hicieramos lo siguiente:
+
+```
+<style>
+ul {
+  background: #3399ff;
+  padding: 20px;
+}
+ul li {
+  background: #cce5ff;
+  color: darkblue;
+  margin: 5px;
+}
+</style>
+<ul>
+  <li>Versa</li>
+  <li>March</li>
+  <li>Kicks</li>
+</ul>
+```
+Todas las etiquetas <ul> serian afectadas por el estilo creado, incluyendo el nav, footer y floating links, ya que estos elementos utilizan la etiqueta <ul>. 
+
+# Buenas prácticas HTML en general
 ## Estructura y semántica
-Utiliza la etiqueta ```<section>``` para separar las secciones principales de tu código.
+Utiliza la etiqueta ```<section class="row">``` para separar las secciones principales de tu código. No omitir la clase ```row``` ya que puede a veces producir errores. 
 
 Otras etiquetas como ```<header>, <nav>, <main>, <footer>``` las usan elementos que no podemos editar dentro del CMS. 
 
