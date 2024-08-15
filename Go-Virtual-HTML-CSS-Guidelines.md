@@ -152,7 +152,7 @@ ul li {
 ```
 
 
-# Buenas prácticas HTML en general
+# Buenas prácticas en general
 ## Estructura y semántica
 Utiliza la etiqueta ```<section class="row">``` para separar las secciones principales de tu código. No omitir la clase ```row``` ya que puede a veces producir errores. 
 
