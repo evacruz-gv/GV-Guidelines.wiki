@@ -81,7 +81,7 @@ Es imperativo probar el código generado directamente en el CMS ya que por el mo
 
 En DealerOn la creación de botones se hace mediante un anchor al que se le agregan las clases de [botón de Bootstrap](https://getbootstrap.com/docs/3.4/css/#buttons) ademas de esas clases la clase principal para botones call to action usados en DO se llama ```btn-cta```.
 
-No usar la etiqueta <button> ya que suele visualizarse de manera diferente. 
+No usar la etiqueta ```<button>``` ya que suele visualizarse de manera diferente. 
 
 ```
 <a class="btn btn-cta" href="#" role="button">Boton</a>
