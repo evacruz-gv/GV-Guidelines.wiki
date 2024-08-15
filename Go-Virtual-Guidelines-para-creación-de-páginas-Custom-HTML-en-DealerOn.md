@@ -75,7 +75,9 @@ Para usar este metodo debe crearse un contenedor padre con la clase ```container
 
 ## Probar código directamente en el CMS
 
-Es imperativo probar el código generado directamente en el CMS ya que por el momento no contamos con ninguna manera de replicar exactamente la manera en que DealerOn compila el código de manera local. Al crear una página, utiliza el link generado en el CMS para ver tu trabajo y verificar que está funcionando y visualizandose de manera correcta. 
+Es imperativo probar el código generado directamente en el CMS ya que por el momento no contamos con ninguna manera de replicar exactamente la manera en que DealerOn compila el código de manera local. 
+
+Al crear una página, utiliza el link generado en el CMS para ver tu trabajo y verificar que está funcionando y visualizandose de manera correcta en diferentes tamaños de pantalla.
 
 ## Botones
 
