@@ -129,9 +129,9 @@ ul.nissan-modelos li {
   <li>Kicks</li>
 </ul>
 ```
-En donde al asignar la clase nissan-modelos a la etiqueta ```<ul>``` se puede llamar especificamente esa clase en los estilos CSS.
+En este ejemplo se aplica el estilo creado unicamente a la lista desorddenada con la clase  ```nissan-modelos```.
 
-Si al contrario unicamente hicieramos lo siguiente:
+Si al contrario se hiciera lo siguiente:
 
 ```
 <style>
