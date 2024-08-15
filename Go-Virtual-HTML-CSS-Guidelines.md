@@ -94,9 +94,11 @@ En todas las imágenes que se desean usar de manera resposiva es necesario añad
 
 ```
 
-## Diferentes tamaños de texto
+## Texto
 
-Se prefiere el uso de ```font-size: small;``` font-size: medium;``` ```font-size: large;``` para crear diferentes tamaños de texto o bien px en lugar de otras unidades de medidas.
+Usa las diferentes [clases proporcionadas por Boostrap](https://getbootstrap.com/docs/3.4/css/#type) para dar estilo a tu texto. 
+
+Se prefiere el uso de ```font-size: small;``` ```font-size: medium;``` ```font-size: large;``` para crear diferentes tamaños de texto o bien px en lugar de otras unidades de medidas.
 
 ## Especificidad en el uso de selectores CSS
 
