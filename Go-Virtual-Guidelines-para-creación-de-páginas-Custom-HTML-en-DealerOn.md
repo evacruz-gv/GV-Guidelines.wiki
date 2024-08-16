@@ -195,9 +195,19 @@ El atributo ```alt``` y title ```title``` en imágenes debe tener texto descript
 
 Para nombrar clases, ID's y funciones:
 
+Usar nombres descriptivos que esten relacionados con el elemento y su función. Evitar uso de nombres que no están relacionados con la función del elemento. 
+
+Ejemplos de buen uso:
+
+```.contenedor-iconos``` ```.slider-tecnología``` ```.modal-legales```
+
+Ejemplos de mal uso:
+
+```.hola``` ```.carrito``` ```.mg-500```
+
 Para facilitar lectura en DealerOn y los sitios Go Virtual se usan [convenciones de nomenclatura](https://www.aluracursos.com/blog/convenciones-de-nomenclatura-camel-pascal-kebab-snake-case) comunmente encontraras camelCase y Kebab case, por lo que se les da prioridad al uso de estas dos convenciones.
 
-Usar nombres descriptivos que esten relacionados con el elemento y su función, tales como "contenedor-iconos", "slider-tecnología", "modal-legales".
+
 
 ### Comentarios
 Deja comentarios en el HTML y CSS que ayuden a identificar secciones, para explicar partes del código que no son obvias, para escribir fechas de actualización u otra información importante.
